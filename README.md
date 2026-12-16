@@ -28,27 +28,29 @@
 
 ## My Projects:
 
-### [1. Computer Vision Software for Astronomical Data - "StarTrack"](https://github.com/matthiasarndt/StarTrack/blob/main/README.md)
+### [1. Computer Vision Software for Astronomical Data - "StarTrack"](https://github.com/matthiasarndt/startrack/blob/main/README.md)
 
 StarTrack is Computer Vision (CV) software developed in Python to process Astronomical data of objects in deep space - providing functionality for image processing, star detection, and noise reduction:
 
 <p align="center">
-<img src="https://github.com/matthiasarndt/StarTrack/blob/main/figures/m82_before_after_gif.gif" width="500"/>
+<img src="https://github.com/matthiasarndt/startrack-guide/blob/main/figures/m82_before_after_gif.gif" width="500"/>
 </p>
 
-### [2. Deep Space Astronomy Portfolio](https://github.com/matthiasarndt/Astrophotography/blob/main/README.md)
+### [2. Deep Space Astronomy Portfolio](https://github.com/matthiasarndt/astronomy/blob/main/README.md)
 
 I have taken images of many objects in Deep Space - some as far away as ~20-30 million Light Years! Click the link above to see my portfolio. 
 
 <p align="center">
-<img src="https://github.com/matthiasarndt/Astrophotography/blob/main/Astronomy_Portfolio1.png" width="750"/>
+<img src="https://github.com/matthiasarndt/astronomy/blob/main/Astronomy_Portfolio1.png" width="750"/>
 </p>
 
 To do this, I use an apochromatic refractor, a newtonian reflector, a motorised mount, and open-source PID control software to track targets:
 
 <p align="center">
-<img src="https://github.com/matthiasarndt/Astrophotography/blob/main/Astronomy_Portfolio2.png" width="750"/>
+<img src="https://github.com/matthiasarndt/astronomy/blob/main/Astronomy_Portfolio2.png" width="750"/>
 </p>
 
+### [3. Hypersonic Flow Control, Imperial College London MSc Research Project](https://github.com/matthiasarndt/imperial-aeronautics-thesis)
 
+My MSc thesis research project, undertaken at Imperial College London 2021-2022.
 
