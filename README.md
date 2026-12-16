@@ -54,3 +54,6 @@ To do this, I use an apochromatic refractor, a newtonian reflector, a motorised 
 
 My MSc thesis research project, undertaken at Imperial College London 2021-2022.
 
+<p align="center">
+<img src="https://github.com/matthiasarndt/imperial-aeronautics-thesis/blob/main/data/1cm_substrate_contour.png" width="600"/>
+</p>
