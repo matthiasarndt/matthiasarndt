@@ -28,7 +28,7 @@
 
 ## My Projects:
 
-### [1. Computer Vision Software for Astronomical Data - "StarTrack"](https://github.com/matthiasarndt/startrack/blob/main/README.md)
+### [1. Computer Vision Software for Astronomical Data - "StarTrack"](https://github.com/matthiasarndt/startrack-guide)
 
 StarTrack is Computer Vision (CV) software developed in Python to process Astronomical data of objects in deep space - providing functionality for image processing, star detection, and noise reduction:
 
