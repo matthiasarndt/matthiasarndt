@@ -50,7 +50,7 @@ To do this, I use an apochromatic refractor, a newtonian reflector, a motorised 
 <img src="https://github.com/matthiasarndt/astronomy/blob/main/Astronomy_Portfolio2.png" width="750"/>
 </p>
 
-### [3. Hydrodynamic Effects of Advanced Materials in Hypersonic Flow](https://github.com/matthiasarndt/imperial-aeronautics-thesis)
+### [3. Hydrodynamic Effects of Advanced Materials for Hypersonic Re-entry Vehicles](https://github.com/matthiasarndt/imperial-aeronautics-thesis)
 
 My MSc thesis research project, undertaken at Imperial College London 2021-2022.
 
